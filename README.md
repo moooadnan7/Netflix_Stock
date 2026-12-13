@@ -16,7 +16,6 @@ NFLX.csv -> validate/clean -> 8 features -> 30-day windows -> LSTM (trend) --\
         train.py -> optimize.py (prune -> ONNX -> INT8) -> infer.py (ONNX Runtime only)
 ```
 
-![risk profile](outputs/nflx_risk_profile.png)
 
 ## Setup & run
 ```bash
